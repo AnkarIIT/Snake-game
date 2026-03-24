@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Classic Snake</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="game-panel" aria-label="Classic Snake game">
+        <header class="game-header">
+          <div>
+            <p class="eyebrow">Classic Snake</p>
+            <h1>Snake</h1>
+          </div>
+          <div class="scoreboard" aria-live="polite">
+            <div class="score-card">
+              <span class="score-label">Score</span>
+              <strong id="score">0</strong>
+            </div>
+            <div class="score-card">
+              <span class="score-label">Status</span>
+              <strong id="status">Running</strong>
+            </div>
+          </div>
+        </header>
+
+        <div class="board-frame">
+          <div
+            id="board"
+            class="board"
+            role="grid"
+            aria-label="Snake game board"
+          ></div>
+        </div>
+
+        <div class="game-actions">
+          <button id="pause-button" type="button">Pause</button>
+          <button id="restart-button" type="button">Restart</button>
+        </div>
+
+        <section class="controls-panel" aria-label="Game controls">
+          <p class="help-text">Use arrow keys or WASD. Press Space to pause.</p>
+          <div class="touch-controls">
+            <button type="button" data-direction="up" aria-label="Move up">Up</button>
+            <div class="touch-row">
+              <button type="button" data-direction="left" aria-label="Move left">Left</button>
+              <button type="button" data-direction="down" aria-label="Move down">Down</button>
+              <button type="button" data-direction="right" aria-label="Move right">Right</button>
+            </div>
+          </div>
+          <p id="message" class="message">Eat food, grow longer, and avoid walls or yourself.</p>
+        </section>
+      </section>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
